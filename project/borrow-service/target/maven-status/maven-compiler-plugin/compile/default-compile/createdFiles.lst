@@ -1,0 +1,9 @@
+com/library/borrow/controller/BorrowRecordController.class
+com/library/borrow/dto/BorrowRecordDTO.class
+com/library/borrow/repository/BorrowRecordRepository.class
+com/library/borrow/client/UserServiceClient.class
+com/library/borrow/dto/BorrowRequest.class
+com/library/borrow/client/BookServiceClient.class
+com/library/borrow/service/BorrowRecordService.class
+com/library/borrow/entity/BorrowRecord.class
+com/library/borrow/BorrowServiceApplication.class

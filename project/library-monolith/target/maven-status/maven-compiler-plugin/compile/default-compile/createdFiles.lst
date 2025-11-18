@@ -1,0 +1,16 @@
+com/library/controller/UserController.class
+com/library/entity/Book.class
+com/library/controller/BorrowRecordController.class
+com/library/controller/BookController.class
+com/library/dto/BorrowRequest.class
+com/library/service/UserService.class
+com/library/service/BookService.class
+com/library/repository/UserRepository.class
+com/library/LibraryManagementApplication.class
+com/library/service/BorrowRecordService.class
+com/library/repository/BookRepository.class
+com/library/dto/UserDTO.class
+com/library/repository/BorrowRecordRepository.class
+com/library/entity/BorrowRecord.class
+com/library/entity/User.class
+com/library/dto/BookDTO.class

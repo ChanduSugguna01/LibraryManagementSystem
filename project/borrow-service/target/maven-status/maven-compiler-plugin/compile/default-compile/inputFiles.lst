@@ -1,0 +1,9 @@
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/repository/BorrowRecordRepository.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/dto/BorrowRecordDTO.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/BorrowServiceApplication.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/dto/BorrowRequest.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/client/UserServiceClient.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/entity/BorrowRecord.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/client/BookServiceClient.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/service/BorrowRecordService.java
+/home/raghu-ram/Documents/microservices/project/borrow-service/src/main/java/com/library/borrow/controller/BorrowRecordController.java
